@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio combining design, coding, and AI experiments.">
+  <title>My Creative Lab | Design × Code × AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="กลับหน้าแรก"><span class="brand-mark">✳</span> MY CREATIVE LAB</a>
+    <nav aria-label="เมนูหลัก">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="สลับธีม">◐</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> CREATIVE TECHNOLOGY PORTFOLIO</p>
+        <h1>Design with ideas.<br><span>Build with code.</span><br>Explore with AI.</h1>
+        <p class="intro">สวัสดีครับ ผมเป็นคนที่สนใจการออกแบบ สื่อดิจิทัล และเทคโนโลยี ชอบทดลองเปลี่ยนไอเดียให้กลายเป็นผลงานที่ใช้งานได้จริง</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore my work <span>↗</span></a>
+          <a class="text-link" href="#about">More about me ↓</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="ภาพกราฟิกตกแต่ง">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-card card-design"><span>✳</span><small>DESIGN</small></div>
+        <div class="art-card card-code"><span>&lt;/&gt;</span><small>CODE</small></div>
+        <div class="art-card card-ai"><span>✦</span><small>AI</small></div>
+        <div class="art-center">IDEAS<br><b>IN MOTION</b></div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">+</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="ความสนใจ">
+      <div>GRAPHIC DESIGN <span>✳</span> WEB DEVELOPMENT <span>✳</span> AI EXPERIMENTS <span>✳</span> DIGITAL STORYTELLING <span>✳</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Curious mind,<br><span>creative approach.</span></h2></div>
+      <div class="about-copy">
+        <p>ผมสนุกกับการเรียนรู้เครื่องมือใหม่ ๆ และการผสมผสานความคิดสร้างสรรค์เข้ากับเทคโนโลยี ตั้งแต่งานกราฟิก การตัดต่อวิดีโอ ไปจนถึงการเริ่มต้นพัฒนาเว็บไซต์</p>
+        <p class="muted">เว็บไซต์นี้เป็นพื้นที่รวบรวมการทดลองและพัฒนาทักษะของผม โดยจะค่อย ๆ เพิ่มผลงานจริงเมื่อทำโปรเจกต์ใหม่</p>
+        <div class="mini-stats"><div><b>03</b><span>Creative fields</span></div><div><b>∞</b><span>Things to learn</span></div></div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-topline"><div><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects & <span>experiments.</span></h2></div><p class="muted section-note">โปรเจกต์เริ่มต้นและพื้นที่สำหรับเพิ่มผลงานในอนาคต</p></div>
+      <div class="filters" role="group" aria-label="กรองโปรเจกต์">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="design">Design</button>
+        <button class="filter" data-filter="code">Code</button>
+        <button class="filter" data-filter="ai">AI</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-category="code">
+          <div class="project-visual visual-web"><span class="visual-label">01 / WEB</span><div class="browser-ui"><i></i><i></i><i></i><div class="browser-line"></div><div class="browser-block"></div><div class="browser-block short"></div></div></div>
+          <div class="project-meta"><span>CODE · HTML / CSS / JS</span><span>2026</span></div>
+          <h3>My Creative Lab</h3><p>เว็บไซต์ Portfolio ที่สร้างด้วย HTML, CSS และ JavaScript พร้อม responsive layout และตัวกรองหมวดหมู่ผลงาน</p>
+          <span class="status">● First project</span>
+        </article>
+        <article class="project-card" data-category="design">
+          <div class="project-visual visual-design"><span class="visual-label">02 / VISUAL</span><div class="poster-shape">MAKE<br><em>IT</em><br>MATTER.</div><span class="poster-orb"></span></div>
+          <div class="project-meta"><span>DESIGN · GRAPHIC</span><span>IN PROGRESS</span></div>
+          <h3>Visual Design Studies</h3><p>พื้นที่รวบรวมงานออกแบบกราฟิก โปสเตอร์ และงานทดลองจัดองค์ประกอบที่ทำด้วย Canva หรือ Photoshop</p>
+          <span class="status planned">○ Add your real design</span>
+        </article>
+        <article class="project-card" data-category="ai">
+          <div class="project-visual visual-ai"><span class="visual-label">03 / AI LAB</span><div class="ai-orb">✦</div><div class="ai-ring"></div><div class="ai-caption">HUMAN IDEA<br>+ AI TOOLS</div></div>
+          <div class="project-meta"><span>AI · CREATIVE WORKFLOW</span><span>IN PROGRESS</span></div>
+          <h3>AI Creative Experiments</h3><p>บันทึกการทดลองใช้ AI เพื่อช่วย brainstorm ไอเดีย วางโครงเรื่อง และพัฒนาคอนเซปต์งานสร้างสรรค์</p>
+          <span class="status planned">○ Add experiment notes</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div><p class="eyebrow">03 / TOOLKIT</p><h2>Tools I use<br><span>& skills I grow.</span></h2></div>
+      <div class="skill-list">
+        <div class="skill"><div><b>Canva</b><span>Graphic design</span></div><span class="skill-tag">DESIGN</span></div>
+        <div class="skill"><div><b>Photoshop</b><span>Image editing</span></div><span class="skill-tag">DESIGN</span></div>
+        <div class="skill"><div><b>CapCut</b><span>Video editing</span></div><span class="skill-tag">VIDEO</span></div>
+        <div class="skill"><div><b>HTML / CSS / JavaScript</b><span>Learning through projects</span></div><span class="skill-tag">CODE</span></div>
+        <div class="skill"><div><b>AI tools</b><span>Ideation & creative exploration</span></div><span class="skill-tag">AI</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">04 / WHAT'S NEXT?</p>
+      <h2>Have an idea?<br><span>Let's make it real.</span></h2>
+      <p>เปิดรับการเรียนรู้ ทดลองทำโปรเจกต์ และแลกเปลี่ยนไอเดียใหม่ ๆ</p>
+      <!-- Replace the example links below with your real profile/contact links. -->
+      <a class="button light" href="https://github.com/" target="_blank" rel="noreferrer">Find me on GitHub ↗</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> MY CREATIVE LAB</span><span>DESIGN × CODE × AI</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>

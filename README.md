@@ -1,43 +1,28 @@
+# My Creative Lab — Design × Code × AI
 
-# My Portfolio
+A responsive personal portfolio website that brings together design, coding, and AI-assisted creative exploration.
 
-Hi! I'm a creative learner interested in technology, design, and digital media.
+## Features
+- Responsive layout for desktop, tablet, and mobile
+- Dark / light theme toggle
+- Project filters: All, Design, Code, AI
+- Sections for About, Projects, Skills, and Contact
+- Built with HTML, CSS, and vanilla JavaScript
 
-## About Me
-I enjoy creating digital content, designing graphics, editing videos, and exploring new technologies.
+## Run locally
+1. Download or clone this repository.
+2. Open `index.html` in a web browser.
 
-## Skills
-- Canva – Graphic Design
-- Adobe Photoshop – Image Editing
-- CapCut – Video Editing
-- Camera Operation – Film Production
-- Creative Thinking – Content Development
+No build tools or dependencies are required.
 
-## Experience & Activities
+## Customize
+- Update the About section with your own introduction.
+- Replace project descriptions with real work and add screenshots or links.
+- Add your actual GitHub, email, or social links in the Contact section.
+- Keep skill levels and project claims accurate.
 
-### Film Production
-- Participated in a student film production project.
-- Worked with camera equipment during a live concert.
-- Participated in OFOS CineBridge 11 (2025).
+## Project status
+This is a first portfolio project and a learning exercise. The Design and AI project cards are placeholders for real work to be added later.
 
-### Graphic Design
-- Created visual designs and digital media.
-- Worked on portfolio and graphic design projects.
-
-### Video Editing
-- Edited videos using CapCut.
-- Explored creative storytelling and short-form video.
-
-## Interests
-- Open Source
-- Artificial Intelligence
-- Web Development
-- Graphic Design
-- Digital Media
-
-## Goals
-I aim to improve my technical skills, build real-world projects, and contribute to the open-source community.
-
----
-Thanks for visiting my portfolio!
-
+## License
+You may reuse and modify this project for your personal portfolio.

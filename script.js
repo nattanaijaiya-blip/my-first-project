@@ -118,3 +118,82 @@ window.addEventListener("pointermove", (event) => {
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+// ==========================================
+// MY CREATIVE LAB — PROJECT DETAIL SYSTEM
+// ==========================================
+
+const projectData = {
+  portfolio: {
+    category: "CODE · WEB DEVELOPMENT",
+    title: "My Creative Lab",
+    description:
+      "เว็บไซต์ Personal Portfolio ที่ผสมผสาน Design, Coding และ AI เพื่อแสดงตัวตน ทักษะ และผลงานสร้างสรรค์",
+    process:
+      "เริ่มจากการวางแนวคิด Creative Technology Portfolio ออกแบบ Layout และ Color System จากนั้นพัฒนาด้วย HTML, CSS และ JavaScript พร้อมระบบกรองโปรเจกต์และ Dark/Light Mode",
+    tools: "HTML, CSS, JavaScript, GitHub Pages",
+    status: "BUILT · FIRST PROJECT"
+  },
+
+  design: {
+    category: "DESIGN · GRAPHIC DESIGN",
+    title: "Visual Design Studies",
+    description:
+      "พื้นที่ทดลองสร้างสรรค์ผลงานกราฟิก โปสเตอร์ Typography และการจัดองค์ประกอบภาพ",
+    process:
+      "เริ่มจากการหาแรงบันดาลใจ กำหนด Mood & Tone เลือกสีและตัวอักษร ทดลองจัดวางองค์ประกอบ และปรับปรุงผลงานให้มีเอกลักษณ์",
+    tools: "Canva, Adobe Photoshop",
+    status: "IN PROGRESS · ADD REAL WORK"
+  },
+
+  ai: {
+    category: "AI · CREATIVE EXPERIMENTS",
+    title: "AI Creative Experiments",
+    description:
+      "การทดลองนำ AI มาเป็นเครื่องมือช่วยพัฒนาไอเดีย สร้างแนวคิด และต่อยอดกระบวนการทำงานสร้างสรรค์",
+    process:
+      "ทดลองใช้ AI ช่วย Brainstorming วางโครงเรื่อง สร้าง Prompt และสำรวจแนวทางการสร้างสรรค์ใหม่ ๆ โดยใช้ความคิดของมนุษย์เป็นตัวกำหนดทิศทาง",
+    tools: "ChatGPT, AI Creative Tools",
+    status: "IN PROGRESS · DOCUMENT PROCESS"
+  }
+};
+
+// Elements
+const projectDialog = document.getElementById("projectDialog");
+const dialogTitle = document.getElementById("dialogTitle");
+const dialogCategory = document.getElementById("dialogCategory");
+const dialogDescription = document.getElementById("dialogDescription");
+const dialogProcess = document.getElementById("dialogProcess");
+const dialogTools = document.getElementById("dialogTools");
+const dialogStatus = document.getElementById("dialogStatus");
+const dialogClose = document.getElementById("dialogClose");
+
+// Open project details
+document.querySelectorAll(".project-open").forEach((button) => {
+  button.addEventListener("click", () => {
+    const project = projectData[button.dataset.project];
+
+    if (!project || !projectDialog) return;
+
+    dialogCategory.textContent = project.category;
+    dialogTitle.textContent = project.title;
+    dialogDescription.textContent = project.description;
+    dialogProcess.textContent = project.process;
+    dialogTools.textContent = project.tools;
+    dialogStatus.textContent = project.status;
+
+    projectDialog.showModal();
+  });
+});
+
+// Close button
+dialogClose?.addEventListener("click", () => {
+  projectDialog.close();
+});
+
+// Close when clicking outside the dialog
+projectDialog?.addEventListener("click", (event) => {
+  if (event.target === projectDialog) {
+    projectDialog.close();
+  }
+});

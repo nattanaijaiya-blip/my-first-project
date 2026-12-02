@@ -1,28 +1,38 @@
-# My Creative Lab — Design × Code × AI
+# MY CREATIVE LAB — Design × Code × AI
 
-A responsive personal portfolio website that brings together design, coding, and AI-assisted creative exploration.
+A responsive personal portfolio website for documenting creative work and learning progress across design, web development, and AI-assisted creative experiments.
 
 ## Features
-- Responsive layout for desktop, tablet, and mobile
+- Responsive desktop, tablet, and mobile layouts
+- Creative motion effects and scroll reveal
 - Dark / light theme toggle
 - Project filters: All, Design, Code, AI
-- Sections for About, Projects, Skills, and Contact
+- Project detail dialog with process and tools
+- Mobile navigation menu
+- Scroll progress indicator
+- Reduced-motion accessibility support
 - Built with HTML, CSS, and vanilla JavaScript
 
 ## Run locally
-1. Download or clone this repository.
-2. Open `index.html` in a web browser.
+Open `index.html` in a web browser. No build tools or dependencies are required.
 
-No build tools or dependencies are required.
+## Publish with GitHub Pages
+1. Open your repository.
+2. Choose **Add file → Upload files**.
+3. Upload `index.html`, `style.css`, `script.js`, and `README.md` to the repository root (not inside another folder).
+4. Commit the changes to the `main` branch.
+5. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/(root)`.
+6. Wait for the GitHub Pages deployment to finish.
 
-## Customize
+## Personalize before sharing
 - Update the About section with your own introduction.
-- Replace project descriptions with real work and add screenshots or links.
-- Add your actual GitHub, email, or social links in the Contact section.
-- Keep skill levels and project claims accurate.
+- Add real screenshots and links for your design projects.
+- Document actual AI experiments, prompts, decisions, and final outputs.
+- Keep project statuses and skill descriptions accurate.
+- Replace the GitHub profile link if your username changes.
 
 ## Project status
-This is a first portfolio project and a learning exercise. The Design and AI project cards are placeholders for real work to be added later.
+The website itself is a completed first coding project. The Design and AI cards are clearly marked as planned until real case studies are added.
 
 ## License
 You may reuse and modify this project for your personal portfolio.
